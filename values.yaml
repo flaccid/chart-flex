@@ -144,6 +144,11 @@ statefulset:
 
 cronjobs: []
 
+# Entries added to the Deployment's /etc/hosts, for example:
+# - ip: 192.0.2.10
+#   hostnames: [auth.example.com]
+hostAliases: []
+
 nodeSelector: {}
 
 tolerations: []
