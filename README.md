@@ -42,6 +42,8 @@ The following table lists the configurable parameters of the flex chart and the 
 | Parameter           | Description                          | Default         |
 | ------------------- | -------------------------------------| --------------- |
 | `affinity`              |                                    | `{}`            |
+| `deployment.strategy`   | Deployment update strategy (rendered as-is), e.g. `{type: RollingUpdate, rollingUpdate: {maxSurge: 0, maxUnavailable: 1}}` | `{}` |
+| `podDisruptionBudget.enabled` | Render a PodDisruptionBudget for the pods; set `minAvailable` or `maxUnavailable` | `false` |
 | `autoscaling.enabled` |                                    | `false`         |
 | `autoscaling.minReplicas` |                                | `1`             |
 | `autoscaling/maxReplicas` |                                | `100`           |

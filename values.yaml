@@ -124,6 +124,11 @@ daemonset:
 
 deployment:
   enabled: true
+  # Optional Deployment update strategy, rendered as-is, for example:
+  # strategy:
+  #   type: RollingUpdate
+  #   rollingUpdate: {maxSurge: 0, maxUnavailable: 1}
+  strategy: {}
   # Kubernetes Volume entries for the Deployment pod.
   volumes: []
   # Kubernetes VolumeMount entries for the Deployment's main container.
@@ -154,3 +159,10 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+# Optional PodDisruptionBudget for the workload's pods. Set exactly one of
+# minAvailable or maxUnavailable.
+podDisruptionBudget:
+  enabled: false
+  # minAvailable: 1
+  # maxUnavailable: 1
