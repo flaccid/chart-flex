@@ -10,7 +10,7 @@ A single Helm chart (`flex`) that doubles as a published Helm repo (GitHub Pages
 ## Release flow (required for any template/values change)
 1. Bump `version:` in `Chart.yaml` (semver).
 2. `helm package .` → creates `flex-<version>.tgz`.
-3. Remove the old `flex-*.tgz` from the repo root.
+3. Keep older `flex-*.tgz` packages that anything still pins (the infrastructure repo's Argo CD apps pin specific versions); removing one drops it from `index.yaml` and breaks those syncs.
 4. `helm repo index --url https://flaccid.github.io/chart-flex/ .` to regenerate `index.yaml`.
 5. Commit everything (source, tgz, index.yaml), tag `vX.Y.Z`, push main + tag.
 
