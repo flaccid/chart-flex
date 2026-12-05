@@ -25,6 +25,12 @@ tty:
 probes:
   enabled: true
   # Deployment workload only. Defaults preserve the historical hardcoded probe.
+  startup:
+    enabled: false
+    path: /
+    periodSeconds: 5
+    timeoutSeconds: 1
+    failureThreshold: 24
   liveness:
     path: /
     initialDelaySeconds: 10
