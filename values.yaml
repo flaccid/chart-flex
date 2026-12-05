@@ -40,6 +40,8 @@ probes:
     failureThreshold: 3
   readiness:
     path: /
+    # Optional exec command instead of the HTTP check.
+    exec: []
     initialDelaySeconds: 10
     periodSeconds: 10
     timeoutSeconds: 1

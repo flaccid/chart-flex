@@ -96,10 +96,16 @@ spec:
             successThreshold: {{ .Values.probes.liveness.successThreshold }}
             failureThreshold: {{ .Values.probes.liveness.failureThreshold }}
           readinessProbe:
+            {{- with .Values.probes.readiness.exec }}
+            exec:
+              command:
+                {{- toYaml . | nindent 16 }}
+            {{- else }}
             httpGet:
               path: {{ .Values.probes.readiness.path }}
               port: http
               scheme: HTTP
+            {{- end }}
             initialDelaySeconds: {{ .Values.probes.readiness.initialDelaySeconds }}
             periodSeconds: {{ .Values.probes.readiness.periodSeconds }}
             timeoutSeconds: {{ .Values.probes.readiness.timeoutSeconds }}
