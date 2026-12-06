@@ -3,7 +3,32 @@ entries:
   flex:
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.589913833+11:00"
+    created: "2026-12-06T13:43:28.626847393+11:00"
+    description: An example of a flexible Helm chart which could help developers
+    digest: 20f9b81b38bdf162b8fe0c2308cbe974912bc3e67b1b0f1512a0d13d46fca4f8
+    home: https://github.com/flaccid/chart-flex
+    icon: https://upload.wikimedia.org/wikipedia/en/thumb/7/73/Mr._Clean_logo.png/220px-Mr._Clean_logo.png
+    keywords:
+    - http
+    - web
+    - application
+    - cronjbos
+    - jobs
+    - generic
+    maintainers:
+    - email: chris@fordham.id.au
+      name: Chris Fordham
+      url: https://github.com/flaccid/
+    name: flex
+    sources:
+    - https://github.com/flaccid/chart-flex
+    type: application
+    urls:
+    - https://flaccid.github.io/chart-flex/flex-0.15.0.tgz
+    version: 0.15.0
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2026-12-06T13:43:28.626351426+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: 33904a479e93eb01693110c3d3ebdca6269037c39788177160b2f02bc57ced90
     home: https://github.com/flaccid/chart-flex
@@ -28,7 +53,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.589340745+11:00"
+    created: "2026-12-06T13:43:28.625371003+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: 202ba8e6febc151e5be0a2a2edd24c8476d4fbc4b92b4f8cff0a292ec7c5c611
     home: https://github.com/flaccid/chart-flex
@@ -53,7 +78,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.588000584+11:00"
+    created: "2026-12-06T13:43:28.62449722+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: 45529b2acc34b77dd1a66e1c5bd483e18cc7c04a08855792309530fc0aee9dfb
     home: https://github.com/flaccid/chart-flex
@@ -78,7 +103,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.587376799+11:00"
+    created: "2026-12-06T13:43:28.623816837+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: ee3e241038a4e7aafae078ffd113355f761d5a63a54a4510d0c06762efb29d66
     home: https://github.com/flaccid/chart-flex
@@ -103,7 +128,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.586645956+11:00"
+    created: "2026-12-06T13:43:28.623084848+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: 726c6387b8e0222538c0e1ab053e72fdc91b5936e63546925755aa58319e298f
     home: https://github.com/flaccid/chart-flex
@@ -128,7 +153,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-12-05T19:28:37.590668672+11:00"
+    created: "2026-12-06T13:43:28.627504422+11:00"
     description: An example of a flexible Helm chart which could help developers
     digest: c449c603f910e80613396d8f4e996d736278693829e66c213af8154ef5731d42
     home: https://github.com/flaccid/chart-flex
@@ -151,4 +176,4 @@ entries:
     urls:
     - https://flaccid.github.io/chart-flex/flex-0.9.0.tgz
     version: 0.9.0
-generated: "2026-12-05T19:28:37.585390746+11:00"
+generated: "2026-12-06T13:43:28.621771568+11:00"

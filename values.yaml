@@ -132,6 +132,8 @@ daemonset:
 
 deployment:
   enabled: true
+  # Omit to inherit the ServiceAccount's token automount setting.
+  # automountServiceAccountToken: false
   # Optional Deployment update strategy, rendered as-is, for example:
   # strategy:
   #   type: RollingUpdate
