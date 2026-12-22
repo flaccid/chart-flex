@@ -12,6 +12,9 @@ spec:
   {{- if not .Values.autoscaling.enabled }}
   replicas: {{ .Values.replicaCount }}
   {{- end }}
+  {{- if hasKey .Values.deployment "minReadySeconds" }}
+  minReadySeconds: {{ .Values.deployment.minReadySeconds }}
+  {{- end }}
   {{- with .Values.deployment.strategy }}
   strategy:
     {{- toYaml . | nindent 4 }}
@@ -33,6 +36,9 @@ spec:
         {{- toYaml . | nindent 8 }}
       {{- end }}
       serviceAccountName: {{ include "flex.serviceAccountName" . }}
+      {{- if hasKey .Values.deployment "terminationGracePeriodSeconds" }}
+      terminationGracePeriodSeconds: {{ .Values.deployment.terminationGracePeriodSeconds }}
+      {{- end }}
       {{- if hasKey .Values.deployment "automountServiceAccountToken" }}
       automountServiceAccountToken: {{ .Values.deployment.automountServiceAccountToken }}
       {{- end }}
@@ -56,6 +62,10 @@ spec:
             {{- toYaml .Values.securityContext | nindent 12 }}
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
+          {{- with .Values.deployment.lifecycle }}
+          lifecycle:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
           {{- if .Values.command }}
           command: {{ .Values.command }}
           {{- end }}
